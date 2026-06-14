@@ -13,14 +13,6 @@ def prime_number(number):
 	
 	if number < 2:
 		return False
-		"""
-	first_hundred_diviseur = [x for x in range(1,10001) if x % 2]
-	if number in first_hundred_diviseur:
-		return False
-	for elt in first_hundred_diviseur:
-		if number % elt:
-			return False
-	"""
 	for x in range(2,int(number**(1/2))+1):
 		if number % x:
 			return False
